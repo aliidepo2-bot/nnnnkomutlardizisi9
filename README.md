@@ -1,0 +1,2 @@
+# nnnnkomutlardizisi9
+komutlardizisikomutlardizisikomutlardizisi
